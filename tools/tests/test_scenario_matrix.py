@@ -43,3 +43,9 @@ class RoundTripTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class FilterTests(unittest.TestCase):
+    def test_filter_by_filesystem(self):
+        rows = [row(), row(id="btrfs-nvme-fio-smoke", filesystem="btrfs", tool="fio", profile="smoke")]
+        from scenario_matrix import filter_rows
+        self.assertEqual([r.id for r in filter_rows(rows, filesystem="btrfs")], ["btrfs-nvme-fio-smoke"])

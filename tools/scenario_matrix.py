@@ -70,3 +70,7 @@ def validate(row: Scenario) -> Scenario:
     if row.io_depth < 1:
         raise ValueError("io depth must be >= 1")
     return row
+
+
+def filter_rows(rows, **want):
+    return [r for r in rows if all(getattr(r, k) == v for k, v in want.items())]
