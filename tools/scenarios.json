@@ -20,5 +20,27 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-mdtest-cold-cache",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "swift"
+  },
+  {
+    "id": "lustre-ceph-rbd-elbencho-throughput-peak",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
