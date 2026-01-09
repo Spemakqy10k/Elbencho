@@ -64,5 +64,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "xfs-raid6-ior-throughput-peak",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "throughput",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
