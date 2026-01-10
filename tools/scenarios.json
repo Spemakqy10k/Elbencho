@@ -75,5 +75,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-raid6-elbencho-smoke",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "smoke",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
