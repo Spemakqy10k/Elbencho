@@ -86,5 +86,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-warp-throughput-peak",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
