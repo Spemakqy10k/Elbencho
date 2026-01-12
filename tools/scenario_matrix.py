@@ -74,3 +74,10 @@ def validate(row: Scenario) -> Scenario:
 
 def filter_rows(rows, **want):
     return [r for r in rows if all(getattr(r, k) == v for k, v in want.items())]
+
+
+def summary(rows):
+    from collections import Counter
+    return {"total": len(rows), "filesystems": dict(Counter(r.filesystem for r in rows)),
+            "tools": dict(Counter(r.tool for r in rows)),
+            "mean_threads": round(sum(r.threads for r in rows) / len(rows), 1) if rows else 0}

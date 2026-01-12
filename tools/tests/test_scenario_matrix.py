@@ -49,3 +49,10 @@ class FilterTests(unittest.TestCase):
         rows = [row(), row(id="btrfs-nvme-fio-smoke", filesystem="btrfs", tool="fio", profile="smoke")]
         from scenario_matrix import filter_rows
         self.assertEqual([r.id for r in filter_rows(rows, filesystem="btrfs")], ["btrfs-nvme-fio-smoke"])
+
+class SummaryTests(unittest.TestCase):
+    def test_summary_counts(self):
+        from scenario_matrix import summary
+        s = summary([row(), row(id="zfs-nvme-fio-smoke", filesystem="zfs", tool="fio", profile="smoke")])
+        self.assertEqual(s["total"], 2)
+        self.assertEqual(s["filesystems"]["xfs"], 1)
