@@ -119,5 +119,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "mdraid0-iscsi-mdtest-smoke",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": null
   }
 ]
