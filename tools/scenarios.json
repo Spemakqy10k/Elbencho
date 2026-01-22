@@ -130,5 +130,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "tmpfs-raid6-fio-cold-cache",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
