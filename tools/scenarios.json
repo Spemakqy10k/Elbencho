@@ -141,5 +141,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-iscsi-elbencho-saturation",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "saturation",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
