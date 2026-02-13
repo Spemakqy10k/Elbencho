@@ -196,5 +196,27 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "gcs"
+  },
+  {
+    "id": "xfs-raid6-fio-throughput-peak",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "s3-ceph"
+  },
+  {
+    "id": "zfs-iscsi-elbencho-cold-cache",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
