@@ -218,5 +218,27 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "zfs-iscsi-warp-smoke",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-vdisk-qcow2-fio-cold-cache",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
