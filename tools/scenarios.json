@@ -240,5 +240,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "ext4-iscsi-elbencho-baseline",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
