@@ -81,3 +81,30 @@ def summary(rows):
     return {"total": len(rows), "filesystems": dict(Counter(r.filesystem for r in rows)),
             "tools": dict(Counter(r.tool for r in rows)),
             "mean_threads": round(sum(r.threads for r in rows) / len(rows), 1) if rows else 0}
+
+
+def main(argv=None):
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("list")
+    sub.add_parser("summary")
+    f = sub.add_parser("filter")
+    for name in ("filesystem", "block", "tool", "profile"):
+        f.add_argument(f"--{name}")
+    args = ap.parse_args(argv)
+    rows = load()
+    if args.cmd == "summary":
+        print(json.dumps(summary(rows), indent=2))
+    elif args.cmd == "filter":
+        want = {k: v for k, v in vars(args).items() if k in ("filesystem", "block", "tool", "profile") and v}
+        for r in filter_rows(rows, **want):
+            print(r.id)
+    else:
+        for r in rows:
+            print(r.id)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
