@@ -284,5 +284,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-ceph-rbd-elbencho-cold-cache",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
