@@ -295,5 +295,27 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "zfs-raid6-ior-smoke",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": null
+  },
+  {
+    "id": "ext4-raid6-mdtest-saturation",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "saturation",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
