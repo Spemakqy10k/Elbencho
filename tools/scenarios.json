@@ -317,5 +317,27 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "btrfs-ceph-rbd-elbencho-baseline",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
+  },
+  {
+    "id": "mdraid0-ceph-rbd-ior-smoke",
+    "filesystem": "mdraid0",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
