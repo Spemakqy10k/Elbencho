@@ -339,5 +339,27 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": null
+  },
+  {
+    "id": "xfs-raid6-mdtest-baseline",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "baseline",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-raid6-warp-latency-tail",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
