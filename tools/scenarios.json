@@ -361,5 +361,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-vdisk-qcow2-elbencho-latency-tail",
+    "filesystem": "mdraid0",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
