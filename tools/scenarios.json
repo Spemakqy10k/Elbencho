@@ -372,5 +372,27 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-fio-cold-cache",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-vdisk-qcow2-elbencho-baseline",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
