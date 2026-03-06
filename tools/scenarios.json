@@ -405,5 +405,27 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-iscsi-ior-saturation",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "saturation",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-nvme-elbencho-cold-cache",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
