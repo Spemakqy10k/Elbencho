@@ -427,5 +427,27 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "nvme-nvme-warp-saturation",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "saturation",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-iscsi-fio-saturation",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "saturation",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
