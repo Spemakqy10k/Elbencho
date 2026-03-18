@@ -449,5 +449,27 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "swift"
+  },
+  {
+    "id": "mdraid0-iscsi-warp-saturation",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "saturation",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-iscsi-elbencho-latency-tail",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "latency",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
