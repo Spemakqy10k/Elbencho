@@ -482,5 +482,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "mdraid0-raid6-warp-smoke",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
