@@ -493,5 +493,27 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-ceph-rbd-warp-saturation",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-fio-latency-tail",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
