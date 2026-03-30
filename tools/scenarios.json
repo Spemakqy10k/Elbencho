@@ -515,5 +515,27 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-elbencho-saturation",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-nvme-fio-saturation",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "saturation",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
