@@ -548,5 +548,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-ceph-rbd-warp-mixed-rw",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
