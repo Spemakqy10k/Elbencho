@@ -559,5 +559,27 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-nvme-ior-cold-cache",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-ceph-rbd-ior-cold-cache",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
