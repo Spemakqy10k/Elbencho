@@ -603,5 +603,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-mdtest-throughput-peak",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
