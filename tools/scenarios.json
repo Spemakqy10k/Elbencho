@@ -581,5 +581,27 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "zfs-raid6-fio-smoke",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
+  },
+  {
+    "id": "mdraid0-nvme-warp-mixed-rw",
+    "filesystem": "mdraid0",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
