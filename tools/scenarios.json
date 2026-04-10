@@ -614,5 +614,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "mdraid0-iscsi-warp-mixed-rw",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
