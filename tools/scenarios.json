@@ -636,5 +636,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-nvme-mdtest-latency-tail",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
