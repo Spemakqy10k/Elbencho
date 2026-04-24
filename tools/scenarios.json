@@ -647,5 +647,27 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-raid6-mdtest-throughput-peak",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "throughput",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "gcs"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-warp-throughput-peak",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
