@@ -669,5 +669,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "nvme-ceph-rbd-mdtest-cold-cache",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
