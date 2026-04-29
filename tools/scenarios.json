@@ -691,5 +691,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "btrfs-raid6-elbencho-saturation",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "saturation",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
