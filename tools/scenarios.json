@@ -713,5 +713,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": null
+  },
+  {
+    "id": "btrfs-raid6-warp-smoke",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
