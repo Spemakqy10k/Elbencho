@@ -724,5 +724,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-raid6-warp-smoke",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
