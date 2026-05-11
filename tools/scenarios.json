@@ -735,5 +735,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "ext4-raid6-ior-saturation",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "saturation",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
