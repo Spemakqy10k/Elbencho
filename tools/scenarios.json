@@ -746,5 +746,27 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "ext4-ceph-rbd-fio-throughput-peak",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "gcs"
+  },
+  {
+    "id": "xfs-vdisk-qcow2-ior-smoke-c",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
