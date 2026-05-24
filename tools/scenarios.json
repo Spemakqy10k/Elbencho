@@ -779,5 +779,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-warp-baseline",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
