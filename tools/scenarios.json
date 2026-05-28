@@ -812,5 +812,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "lustre-vdisk-qcow2-fio-mixed-rw",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
