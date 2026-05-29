@@ -834,5 +834,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-raid6-warp-throughput-peak",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "throughput",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
