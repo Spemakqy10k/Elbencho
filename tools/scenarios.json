@@ -845,5 +845,27 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-ceph-rbd-elbencho-saturation",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": null
+  },
+  {
+    "id": "nvme-nvme-mdtest-cold-cache",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "gcs"
   }
 ]
