@@ -867,5 +867,27 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "gcs"
+  },
+  {
+    "id": "nvme-nvme-mdtest-latency-tail",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-raid6-ior-smoke",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "s3-aws"
   }
 ]
