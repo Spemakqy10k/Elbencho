@@ -911,5 +911,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-ior-baseline",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
