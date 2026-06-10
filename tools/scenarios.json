@@ -922,5 +922,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "ext4-nvme-warp-baseline",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
