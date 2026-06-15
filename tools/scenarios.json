@@ -933,5 +933,27 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "ext4-iscsi-ior-cold-cache",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "cold",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "s3-aws"
+  },
+  {
+    "id": "xfs-vdisk-qcow2-elbencho-saturation",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": null
   }
 ]
