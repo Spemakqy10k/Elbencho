@@ -955,5 +955,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "zfs-ceph-rbd-fio-mixed-rw",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
