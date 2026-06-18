@@ -966,5 +966,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "mdraid0-raid6-elbencho-baseline",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
