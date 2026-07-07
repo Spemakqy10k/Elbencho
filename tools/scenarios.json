@@ -988,5 +988,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-iscsi-ior-saturation-alt",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "saturation",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
