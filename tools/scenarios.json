@@ -1021,5 +1021,27 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "swift"
+  },
+  {
+    "id": "mdraid0-vdisk-qcow2-mdtest-saturation-c",
+    "filesystem": "mdraid0",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "gcs"
+  },
+  {
+    "id": "mdraid0-nvme-warp-mixed-rw-b",
+    "filesystem": "mdraid0",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
