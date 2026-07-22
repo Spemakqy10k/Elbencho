@@ -1076,5 +1076,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "tmpfs-nvme-elbencho-saturation",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "saturation",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
