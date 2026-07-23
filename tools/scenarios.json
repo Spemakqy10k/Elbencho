@@ -1087,5 +1087,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "mdraid0-nvme-elbencho-baseline",
+    "filesystem": "mdraid0",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
