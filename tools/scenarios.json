@@ -1098,5 +1098,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "gcs"
+  },
+  {
+    "id": "mdraid0-iscsi-warp-latency-tail",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
