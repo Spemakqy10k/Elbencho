@@ -1109,5 +1109,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-iscsi-fio-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
