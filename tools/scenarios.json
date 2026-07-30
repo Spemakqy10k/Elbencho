@@ -1131,5 +1131,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-warp-latency-tail",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
