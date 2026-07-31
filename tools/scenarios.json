@@ -1142,5 +1142,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "nvme-raid6-ior-mixed-rw",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
