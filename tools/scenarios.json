@@ -1186,5 +1186,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "nvme-nvme-fio-saturation",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "saturation",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "s3-aws"
   }
 ]
