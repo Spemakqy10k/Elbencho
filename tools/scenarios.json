@@ -1197,5 +1197,27 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-raid6-mdtest-smoke",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "swift"
+  },
+  {
+    "id": "mdraid0-nvme-ior-mixed-rw",
+    "filesystem": "mdraid0",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "s3-minio"
   }
 ]
