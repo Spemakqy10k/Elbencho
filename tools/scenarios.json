@@ -1219,5 +1219,27 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-raid6-mdtest-smoke",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-vdisk-qcow2-ior-baseline",
+    "filesystem": "mdraid0",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
