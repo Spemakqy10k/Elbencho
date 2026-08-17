@@ -1241,5 +1241,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-ior-mixed-rw-r2",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
