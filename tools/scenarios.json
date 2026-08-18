@@ -1252,5 +1252,16 @@
     "block_size": "64k",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "mdraid0-vdisk-qcow2-fio-cold-cache",
+    "filesystem": "mdraid0",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": null
   }
 ]
