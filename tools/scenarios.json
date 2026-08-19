@@ -1263,5 +1263,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "zfs-raid6-elbencho-cold-cache",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
