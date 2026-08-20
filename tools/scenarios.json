@@ -1274,5 +1274,27 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "lustre-nvme-mdtest-saturation",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "saturation",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-raid6-elbencho-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
