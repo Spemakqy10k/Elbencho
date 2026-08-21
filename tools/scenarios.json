@@ -1296,5 +1296,27 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-warp-latency-tail",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-iscsi-mdtest-cold-cache",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
