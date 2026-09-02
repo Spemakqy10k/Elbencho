@@ -1318,5 +1318,16 @@
     "block_size": "64k",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "btrfs-raid6-fio-cold-cache",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
