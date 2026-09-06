@@ -1340,5 +1340,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-iscsi-ior-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
