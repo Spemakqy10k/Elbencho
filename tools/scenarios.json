@@ -1362,5 +1362,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-iscsi-fio-saturation",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "saturation",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
