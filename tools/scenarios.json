@@ -1373,5 +1373,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "ext4-nvme-ior-latency-tail",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "gcs"
   }
 ]
