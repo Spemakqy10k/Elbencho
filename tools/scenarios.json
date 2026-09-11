@@ -1384,5 +1384,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-vdisk-qcow2-warp-baseline",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "s3-ceph"
   }
 ]
