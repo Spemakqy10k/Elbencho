@@ -1406,5 +1406,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-raid6-ior-latency-tail",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
