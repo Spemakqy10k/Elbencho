@@ -1417,5 +1417,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-nvme-ior-saturation",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "saturation",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
