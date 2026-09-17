@@ -1428,5 +1428,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-nvme-warp-smoke",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
