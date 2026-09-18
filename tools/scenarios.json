@@ -1439,5 +1439,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-iscsi-ior-baseline",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
