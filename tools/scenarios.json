@@ -1472,5 +1472,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-iscsi-warp-latency-tail",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
