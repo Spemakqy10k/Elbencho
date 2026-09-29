@@ -1483,5 +1483,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "mdraid0-ceph-rbd-warp-saturation",
+    "filesystem": "mdraid0",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
