@@ -1494,5 +1494,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-nvme-fio-latency-tail",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "latency",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "s3-aws"
   }
 ]
