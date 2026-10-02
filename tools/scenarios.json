@@ -1516,5 +1516,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "lustre-ceph-rbd-elbencho-cold-cache",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
