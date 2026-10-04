@@ -1527,5 +1527,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-raid6-elbencho-latency-tail",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "latency",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
