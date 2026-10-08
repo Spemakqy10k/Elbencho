@@ -1560,5 +1560,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-iscsi-fio-latency-tail",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "latency",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
