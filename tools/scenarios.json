@@ -1593,5 +1593,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "gcs"
+  },
+  {
+    "id": "mdraid0-ceph-rbd-elbencho-latency-tail",
+    "filesystem": "mdraid0",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
