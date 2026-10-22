@@ -1615,5 +1615,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-nvme-elbencho-baseline",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
