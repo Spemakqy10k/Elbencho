@@ -1626,5 +1626,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "ext4-iscsi-fio-cold-cache",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": "s3-minio"
   }
 ]
