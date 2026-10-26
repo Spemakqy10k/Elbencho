@@ -1637,5 +1637,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-nvme-mdtest-smoke-b",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
