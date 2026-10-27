@@ -1648,5 +1648,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-iscsi-warp-baseline",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
