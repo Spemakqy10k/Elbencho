@@ -1659,5 +1659,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "ext4-ceph-rbd-elbencho-latency-tail",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
