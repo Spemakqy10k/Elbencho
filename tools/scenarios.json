@@ -1681,5 +1681,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "btrfs-raid6-mdtest-latency-tail",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": null
   }
 ]
