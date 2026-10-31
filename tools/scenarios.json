@@ -1703,5 +1703,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-nvme-mdtest-cold-cache",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
