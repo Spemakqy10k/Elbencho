@@ -1692,5 +1692,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "mdraid0-raid6-fio-mixed-rw",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
