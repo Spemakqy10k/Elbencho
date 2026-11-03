@@ -1736,5 +1736,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "ext4-nvme-ior-mixed-rw",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
