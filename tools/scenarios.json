@@ -1714,5 +1714,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-ceph-rbd-fio-mixed-rw-r2",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
