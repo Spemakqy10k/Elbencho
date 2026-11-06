@@ -1769,5 +1769,16 @@
     "block_size": "64k",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "zfs-vdisk-qcow2-elbencho-saturation",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
