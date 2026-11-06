@@ -1747,5 +1747,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "ext4-iscsi-warp-baseline-b",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 1,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
