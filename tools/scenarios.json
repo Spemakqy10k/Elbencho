@@ -1780,5 +1780,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-nvme-mdtest-baseline",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "baseline",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "s3-minio"
   }
 ]
