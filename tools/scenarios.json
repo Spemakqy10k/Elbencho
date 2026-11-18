@@ -1802,5 +1802,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-nvme-mdtest-smoke-r2",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
