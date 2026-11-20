@@ -1835,5 +1835,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "swift"
+  },
+  {
+    "id": "xfs-iscsi-ior-baseline-b",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
