@@ -1824,5 +1824,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "ext4-nvme-mdtest-saturation",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "saturation",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
