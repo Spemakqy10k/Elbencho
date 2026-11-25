@@ -1868,5 +1868,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-raid6-warp-baseline",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "gcs"
   }
 ]
