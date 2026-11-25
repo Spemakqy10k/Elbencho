@@ -1857,5 +1857,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "btrfs-ceph-rbd-fio-smoke",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
