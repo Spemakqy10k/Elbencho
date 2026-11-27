@@ -1890,5 +1890,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-raid6-fio-mixed-rw",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
