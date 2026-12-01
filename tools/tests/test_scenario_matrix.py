@@ -56,3 +56,17 @@ class SummaryTests(unittest.TestCase):
         s = summary([row(), row(id="zfs-nvme-fio-smoke", filesystem="zfs", tool="fio", profile="smoke")])
         self.assertEqual(s["total"], 2)
         self.assertEqual(s["filesystems"]["xfs"], 1)
+
+class DuplicateIdTests(unittest.TestCase):
+    def test_load_rejects_duplicate_ids(self):
+        import json as _json
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "scenarios.json"
+            row = {"id": "xfs-nvme-elbencho-baseline", "filesystem": "xfs", "block": "nvme",
+                   "tool": "elbencho", "profile": "baseline", "threads": 16,
+                   "block_size": "1m", "io_depth": 32, "object_store": None}
+            path.write_text(_json.dumps([row, row]), encoding="utf-8")
+            with self.assertRaises(ValueError) as ctx:
+                load(path)
+            self.assertIn("duplicate scenario id", str(ctx.exception))
