@@ -43,7 +43,15 @@ class Scenario:
 
 def load(path: Path | str = DEFAULT_PATH) -> list[Scenario]:
     raw = json.loads(Path(path).read_text(encoding="utf-8"))
-    return [Scenario(**row) for row in raw]
+    rows = [Scenario(**row) for row in raw]
+    # The id is the key the CLI and the report rely on. A duplicate would attribute a result to the
+    # wrong stack, so it is refused here rather than overwritten later.
+    seen: set[str] = set()
+    for row in rows:
+        if row.id in seen:
+            raise ValueError(f"duplicate scenario id {row.id!r} in {Path(path).name}")
+        seen.add(row.id)
+    return rows
 
 
 def save(rows: Sequence[Scenario], path: Path | str = DEFAULT_PATH) -> None:
