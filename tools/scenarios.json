@@ -1912,5 +1912,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-ior-smoke",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
